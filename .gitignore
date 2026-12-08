@@ -41,6 +41,7 @@ pip-selfcheck.json
 
 # Unit test / coverage reports
 .coverage
+coverage.xml
 .tox
 nosetests.xml
 
